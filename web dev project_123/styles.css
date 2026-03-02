@@ -1,0 +1,516 @@
+/* General Reset & Fonts */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #2b2b2b;
+    line-height: 1.5;
+    background-color: #ffffff;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+/* Color Variables */
+:root {
+    --primary-blue: #3E73E0;
+    --dark-blue: #3E4A9E;
+    --light-green: #EFFFF4;
+    /* The background color used across sections */
+    --light-green-alt: #F3FBF6;
+    --text-dark: #222222;
+    --text-muted: #555555;
+    --success-green: #37A263;
+    --btn-hover-blue: #3260be;
+}
+
+/* ----- Navbar ----- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 5%;
+    background-color: #ffffff;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.02);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-icon {
+    width: 34px;
+    height: 34px;
+    background-color: var(--dark-blue);
+    color: #ffffff;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 700;
+    font-size: 1.2rem;
+}
+
+.logo-text {
+    font-weight: 600;
+    color: var(--dark-blue);
+    font-size: 1.1rem;
+    letter-spacing: -0.2px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 32px;
+}
+
+.nav-links a {
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: #444;
+    transition: color 0.2s;
+}
+
+.nav-links a:hover {
+    color: var(--primary-blue);
+}
+
+.nav-arrow {
+    font-size: 0.7rem;
+    margin-left: 4px;
+    color: #888;
+}
+
+.nav-buttons {
+    display: flex;
+    gap: 16px;
+}
+
+.btn {
+    padding: 10px 24px;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    cursor: pointer;
+    border: none;
+    transition: 0.3s background-color;
+}
+
+.btn-light {
+    background-color: #F1F4FF;
+    color: #222;
+}
+
+.btn-light:hover {
+    background-color: #e5eafd;
+}
+
+.btn-primary {
+    background-color: var(--primary-blue);
+    color: #ffffff;
+}
+
+.btn-primary:hover {
+    background-color: var(--btn-hover-blue);
+}
+
+/* ----- Hero Section ----- */
+.hero-section {
+    background-color: var(--light-green);
+    padding: 60px 8% 80px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+}
+
+.hero-content {
+    max-width: 50%;
+}
+
+.hero-content h1 {
+    font-size: 2.8rem;
+    font-weight: 700;
+    color: var(--text-dark);
+    line-height: 1.2;
+    margin-bottom: 16px;
+}
+
+.hero-content .subtitle {
+    font-size: 1.15rem;
+    color: var(--text-muted);
+    margin-bottom: 32px;
+    font-weight: 400;
+}
+
+.features-list {
+    margin-bottom: 36px;
+}
+
+.features-list li {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 14px;
+    font-size: 0.95rem;
+    color: var(--text-dark);
+}
+
+.features-list li i {
+    color: #333;
+    font-size: 1rem;
+    width: 20px;
+}
+
+.btn-large {
+    padding: 14px 32px;
+    font-size: 1.05rem;
+    border-radius: 6px;
+    margin-bottom: 12px;
+}
+
+.small-text {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
+
+.highlight-blue {
+    color: var(--primary-blue);
+    font-weight: 600;
+}
+
+.hero-image-container {
+    width: 45%;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Actual Illustrations */
+.hero-illustration-placeholder {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+
+.hero-illustration-placeholder img {
+    width: 100%;
+    max-width: 450px;
+    height: auto;
+}
+
+.students-stats {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background: transparent;
+    padding: 10px;
+    margin-top: -20px;
+    z-index: 2;
+}
+
+.avatars {
+    display: flex;
+}
+
+.avatars img {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    border: 3px solid #EFFFF4;
+    margin-left: -12px;
+    object-fit: cover;
+}
+
+.avatars img:first-child {
+    margin-left: 0;
+}
+
+.rating-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.student-count {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--text-dark);
+}
+
+.stars {
+    color: #FFC107;
+    font-size: 0.8rem;
+    margin-top: 2px;
+    display: flex;
+    gap: 2px;
+}
+
+/* ----- Why Learn C++ Section ----- */
+.why-learn {
+    background-color: #ffffff;
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.section-header h2 {
+    font-size: 2rem;
+    color: var(--text-dark);
+    margin-bottom: 16px;
+}
+
+.section-header p {
+    color: var(--text-muted);
+    font-size: 1.05rem;
+    line-height: 1.6;
+    margin-bottom: 60px;
+}
+
+.why-learn-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+}
+
+.why-image {
+    width: 40%;
+    display: flex;
+    justify-content: center;
+}
+
+.why-illustration {
+    width: 100%;
+    max-width: 380px;
+    height: auto;
+}
+
+.why-list-wrapper {
+    width: 50%;
+    text-align: left;
+}
+
+.why-list {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.why-list li {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    font-size: 1.05rem;
+    color: var(--text-dark);
+    font-weight: 500;
+}
+
+.why-list li i {
+    font-size: 1.2rem;
+    color: #444;
+    width: 24px;
+}
+
+/* ----- Course For You Section ----- */
+.course-for-you {
+    background-color: var(--light-green-alt);
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 2rem;
+    color: var(--text-dark);
+    margin-bottom: 50px;
+}
+
+.personas-container {
+    display: flex;
+    justify-content: center;
+    gap: 15%;
+}
+
+.persona-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 320px;
+}
+
+.persona-image {
+    margin-bottom: 24px;
+    display: flex;
+    justify-content: center;
+}
+
+.persona-illustration {
+    width: 100%;
+    max-width: 250px;
+    height: auto;
+}
+
+.persona-card h3 {
+    font-size: 1.3rem;
+    color: var(--text-dark);
+    margin-bottom: 12px;
+}
+
+.persona-card p {
+    font-size: 0.95rem;
+    color: var(--text-muted);
+    line-height: 1.5;
+}
+
+/* ----- Spacer & Outcome Section ----- */
+.outcome-wrapper {
+    background-color: #ffffff;
+    padding: 80px 8%;
+}
+
+.outcome-section {
+    background-color: var(--light-green);
+    padding: 50px;
+    border-radius: 12px;
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.outcome-section h2 {
+    font-size: 1.8rem;
+    color: var(--text-dark);
+    margin-bottom: 30px;
+}
+
+.outcome-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    text-align: left;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.outcome-list li {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    font-size: 1.05rem;
+    color: var(--text-dark);
+    font-weight: 500;
+}
+
+.outcome-icon {
+    color: var(--success-green);
+    font-size: 1.1rem;
+}
+
+/* ----- Footer ----- */
+.footer {
+    background-color: var(--dark-blue);
+    color: #ffffff;
+    padding: 50px 8% 20px 8%;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 50px;
+}
+
+.footer-column h4 {
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-bottom: 24px;
+    letter-spacing: 0.5px;
+}
+
+.footer-column ul {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.footer-column a {
+    font-size: 0.85rem;
+    color: #e0e5ff;
+    transition: color 0.2s;
+}
+
+.footer-column a:hover {
+    color: #ffffff;
+}
+
+.company-col {
+    width: 20%;
+}
+
+.courses-col {
+    width: 50%;
+}
+
+.services-col {
+    width: 20%;
+}
+
+.courses-flex {
+    display: flex;
+    gap: 40px;
+}
+
+.privacy-title {
+    margin-top: 36px;
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 24px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    font-size: 0.8rem;
+    color: #b0b9fc;
+}
+
+.social-icons {
+    display: flex;
+    gap: 16px;
+}
+
+.social-icons a {
+    color: #ffffff;
+    background-color: rgba(255, 255, 255, 0.1);
+    width: 32px;
+    height: 32px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+/* Helper line adjustments */
+.course-list-left,
+.course-list-right {
+    width: 50%;
+}
